@@ -52,9 +52,7 @@ https://stock-scope-buddy-64.lovable.app
 
 ## 📸 Project Screenshots
 
-| Home | Analysis |
-|------|----------|
-| ![](Homepage.png)
+![Homepage](homepage.png)
 
 | Chart | Historical Data |
 |------|----------------|
