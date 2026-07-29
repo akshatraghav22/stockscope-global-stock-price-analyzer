@@ -50,7 +50,15 @@ https://stock-scope-buddy-64.lovable.app
 
 ## Project Screenshots
 
-(Add screenshots here)
+## 📸 Project Screenshots
+
+| Home | Analysis |
+|------|----------|
+| ![](Homepage.png)
+
+| Chart | Historical Data |
+|------|----------------|
+| ![](Stockchart.png) 
 
 ---
 
