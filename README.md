@@ -54,9 +54,8 @@ https://stock-scope-buddy-64.lovable.app
 
 ![Homepage](homepage.png)
 
-| Chart | Historical Data |
-|------|----------------|
-| ![](Stockchart.png) 
+
+|![Stockchart](Stockchart.png) 
 
 ---
 
